@@ -1,0 +1,160 @@
+/* Estilos generales */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #000000, #B22222);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  color: white;
+}
+
+/* Contenedor principal */
+.container {
+  background: #1a1a1a;
+  margin-top: 40px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.5);
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+}
+
+/* Logo */
+.logo-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.logo {
+  width: 120px;
+  height: auto;
+  animation: heartbeat 1.5s infinite;
+}
+
+/* Animación latido */
+@keyframes heartbeat {
+  0% { transform: scale(1); }
+  25% { transform: scale(1.1); }
+  40% { transform: scale(1); }
+  60% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+/* Título */
+.container h1 {
+  color: #ff0000;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 16px;
+  color: #ddd;
+}
+
+.container p {
+  margin-bottom: 20px;
+  color: #ccc;
+}
+
+/* Área de input y botón */
+.input-area {
+  display: flex;
+  gap: 10px;
+}
+
+#taskInput {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ff0000;
+  font-size: 16px;
+}
+
+#btnAdd {
+  background: #ff0000;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s;
+  box-shadow: 0px 0px 8px rgba(255,0,0,0.5);
+}
+
+#btnAdd:hover {
+  background: #cc0000;
+  box-shadow: 0px 0px 15px rgba(255,0,0,0.8);
+}
+
+/* Lista de productos */
+#taskList {
+  margin-top: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+#taskList li {
+  background: #2a2a2a;
+  margin-bottom: 10px;
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  transition: transform 0.2s, background 0.3s;
+  border-left: 5px solid #ff0000;
+}
+
+#taskList li:hover {
+  transform: scale(1.02);
+  background: #3a3a3a;
+}
+
+/* Botones de editar y borrar */
+.actions button {
+  margin-left: 5px;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+.edit-btn {
+  background: #ffb347;
+  color: black;
+  box-shadow: 0px 0px 6px rgba(255,179,71,0.5);
+}
+
+.edit-btn:hover {
+  background: #e19a33;
+  box-shadow: 0px 0px 12px rgba(255,179,71,0.8);
+}
+
+.delete-btn {
+  background: #ff4d4d;
+  color: white;
+  box-shadow: 0px 0px 6px rgba(255,77,77,0.5);
+}
+
+.delete-btn:hover {
+  background: #d93636;
+  box-shadow: 0px 0px 12px rgba(255,77,77,0.8);
+}
+
+/* Footer */
+footer {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #bbb;
+}
